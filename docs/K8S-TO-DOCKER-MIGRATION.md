@@ -91,7 +91,7 @@ ssh bret@192.168.10.210 'docker load -i /tmp/maintainerr.tar'
 Then set the loaded tag in `ansible/host_vars/docker/main.yml`:
 `docker_maintainerr_image: "ttl.sh/maintainerr-viewcount-fix-v3:24h"`.
 If the tag has already expired and can't be recovered, fall back to
-`ghcr.io/jorenn92/maintainerr:latest` (default) and re-add the config.
+`ghcr.io/maintainerr/maintainerr:latest` (default) and re-add the config.
 
 ## 4. Migrate app config (with the K8s app scaled down for a clean copy)
 

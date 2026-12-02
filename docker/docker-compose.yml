@@ -136,7 +136,7 @@ services:
   maintainerr:
     # Custom patched build saved/loaded from the old cluster (ttl.sh tag is
     # ephemeral); falls back to upstream if MAINTAINERR_IMAGE is unset.
-    image: ${MAINTAINERR_IMAGE:-ghcr.io/jorenn92/maintainerr:latest}
+    image: ${MAINTAINERR_IMAGE:-ghcr.io/maintainerr/maintainerr:latest}
     container_name: maintainerr
     environment:
       - TZ=America/New_York

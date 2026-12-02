@@ -24,7 +24,7 @@
     unpackerr_radarr_api_key: "{{ vault_unpackerr_radarr_api_key | default('changeme') }}"
     mealie_postgres_password: "{{ vault_mealie_postgres_password | default('changeme') }}"
     # Match the images running in the old cluster before cutover
-    maintainerr_image: "{{ docker_maintainerr_image | default('ghcr.io/jorenn92/maintainerr:latest') }}"
+    maintainerr_image: "{{ docker_maintainerr_image | default('ghcr.io/maintainerr/maintainerr:latest') }}"
     mealie_image: "{{ docker_mealie_image | default('ghcr.io/mealie-recipes/mealie:latest') }}"
 
   roles:
