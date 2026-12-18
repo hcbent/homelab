@@ -1,0 +1,15 @@
+---
+# Host-specific variables for pve1 (Proxmox node; NUT primary for the compute-tier UPS).
+#
+# Record of the NUT shutdown command live in /etc/nut/upsmon.conf on pve1. No playbook
+# manages pve1's NUT yet; keep this in step with the host by hand.
+#
+# 2026-12-18 (HCB-513): the previous value,
+#   "/usr/bin/ha-manager set-maintenance --enable && /sbin/shutdown -h +0"
+# never shut the host down: "ha-manager set-maintenance" does not exist on PVE 9.3, and
+# the "&&" skipped the shutdown. The command below uses the real subcommand and ";", so a
+# low-battery event always shuts pve1 down. The previous file is kept on pve1 as
+# /etc/nut/upsmon.conf.bak-hcb513.
+
+nut_ups_name: "ups-compute"
+nut_shutdowncmd: "/usr/sbin/ha-manager crm-command node-maintenance enable pve1; /sbin/shutdown -h +0"

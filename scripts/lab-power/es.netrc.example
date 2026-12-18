@@ -1,0 +1,7 @@
+# /etc/lab-power/es.netrc   (install -m 600; never commit the real file)
+# One line per address the scripts call: the first node of each cluster, plus the lab2 masters.
+machine 192.168.10.110 login elastic password CHANGEME
+machine 192.168.10.111 login elastic password CHANGEME
+machine 192.168.10.112 login elastic password CHANGEME
+machine 192.168.10.157 login elastic password CHANGEME
+machine 192.168.10.119 login elastic password CHANGEME
