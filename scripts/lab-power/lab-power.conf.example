@@ -1,0 +1,6 @@
+# /etc/lab-power/lab-power.conf: optional overrides, sourced by lab-down.sh and lab-up.sh.
+# Anything set in lab-power-lib.sh can be overridden here. No secrets in this file.
+
+# ES_CACERT=/etc/lab-power/lab-ca.pem      # verify the clusters' TLS (default: not verified)
+# T_SHUTDOWN_ES=240                        # shorten if the power-cut notice is short
+# LAB2_DATA_HA=(503 504 505 510)           # after adding a node in ECM
